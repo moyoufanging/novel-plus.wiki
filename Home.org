@@ -1,10 +1,10 @@
 * 安装使用教程
 ** 关键
 必须使用nginx进行部署，参考[[https://github.com/moyoufanging/novel-plus/wiki/%E5%BF%85%E9%A1%BB%E4%BD%BF%E7%94%A8nginx%E8%BF%9B%E8%A1%8C%E5%9F%9F%E5%90%8D%E8%BD%AC%E5%8F%91][这里]]
-** intellij下运行application
+** 选择1. intellij下运行application
 *** 遇到的问题
-** docker部署软件 包遇到的问题
+** 选择2. docker部署软件 包遇到的问题
 由于不同厂家服务器存在差异，很可能本地部署 的软件包能够运行，到了远程就不行了，所以推荐直接使用docker在远程服务器上部署。
-** 本地运行软件包
+** 选择3. 本地运行软件包
 * 后续计划
 详细进展见[[https://github.com/moyoufanging/novel-plus/wiki/%E5%90%8E%E7%BB%AD%E8%AE%A1%E5%88%92][这里]]
